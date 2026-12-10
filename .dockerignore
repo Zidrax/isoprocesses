@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.agents
+.codex
+.aws
+*.tsbuildinfo
+*.log
+README.md
+flake.nix
+flake.lock
+server/*.test.mjs
